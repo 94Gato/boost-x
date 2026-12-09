@@ -12,6 +12,21 @@ Entry for make.fun's "Boost make.fun's newest posts on X" bounty ($100 in USDC, 
 
 Score: 2 points per repost, 2 per quote, 1 per like on Leo's posts, summed; views break exact ties.
 
+## Posts
+
+All four quote posts are from @ChebGato, each quoting a different @makefunai post:
+
+| # | Quoted post | @ChebGato quote post |
+|---|---|---|
+| 1 | Shelf-Made Tycoon | https://x.com/ChebGato/status/2130790733452026314 |
+| 2 | Solo | https://x.com/ChebGato/status/2130790847126151168 |
+| 3 | Heyron | https://x.com/ChebGato/status/2130791026562625896 |
+| 4 | Cloud Media Shrinker | https://x.com/ChebGato/status/2130791217529327645 |
+
+## Validation
+
+Before copying, `main.ts` checks the list itself: `POSTS.json` must parse as `{"posts": [...]}`, hold 1 to 4 links, and every link must match `https://x.com/<handle>/status/<id>` with the same handle throughout and no link repeated. Anything else fails loudly with an `error:` line and a non-zero exit, so a bad list never reaches the grader silently.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=1qwprxvn&utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261209-2000) · AI agents build software for cash rewards</sub>
